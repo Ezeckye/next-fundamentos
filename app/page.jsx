@@ -1,0 +1,22 @@
+import Navegador from '../app/components/navegador'
+
+export default function Inicio() {
+    return (
+        <div style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            height: '100vh'
+        }}>
+            <Navegador texto="Estiloso" destino="/estiloso" />
+            <Navegador texto="Exemplo" destino="/exemplo" cor="#9400d3" />
+            <Navegador texto="JSX" destino="/jsx" cor="crimson" />
+            <Navegador texto="Navegação #01" destino="/navegacao" cor="green" />
+            <Navegador texto="Navegação #02" destino="/cliente/sp/123" cor="blue" />
+            <Navegador texto="Estado" destino="/estado" cor="orange" />
+            <Navegador texto="Integração com API #01" destino="/integracao_1" cor="brown" />
+            <Navegador texto="Estático" destino="/estatico" cor="gray" />
+        </div>
+    )
+}
